@@ -1,0 +1,12 @@
+streamlit
+numpy
+tensorflow
+librosa
+pandas
+matplotlib
+scikit-learn
+requests
+streamlit-lottie
+yt-dlp
+youtube-search-python
+httpx==0.23.0
